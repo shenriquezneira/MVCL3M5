@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MVCL3M5</string>
+    <string name="totalDonaciones">Total Donaciones :%1$s</string>
+    <string name="ingrese">Ingrese una nueva donacion</string>
+    <string name="nueva">Nueva Donacion</string>
+    <string name="donar">Hacer Donacion</string>
+    <string name="total">Total:</string>
+</resources>
